@@ -1,16 +1,22 @@
-## Hi there 👋
+### Hi, I'm Kewell 👋
 
-<!--
-**kewellxing/kewellxing** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Independent macOS audio software developer focused on **verifiable bit-perfect playback**, **Core Audio Exclusive (Hog Mode)**, **USB DACs**, and **lossless/DSD signal integrity**.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Featured Project
+
+- **[HIFI X Player](https://github.com/kewellxing/hifi-x-player)** — Verifiable bit-perfect local Hi-Fi music player for macOS (`FLAC`, `WAV`, `AIFF`, `ALAC`, native `APE`, `DSF`/`DFF` via DoP v1.1 & 64-bit linear-phase DSD → PCM, 12-case PCM CRC verification, and batch 16K FFT lossless source auditing).
+  - Official Website: [www.hifixplayer.com](https://www.hifixplayer.com/)
+  - Latest Release: [v1.2.3 Universal macOS](https://github.com/kewellxing/hifi-x-player/releases/latest)
+  - USB DAC Compatibility: [Tested DACs & Submit Yours](https://github.com/kewellxing/hifi-x-player/issues/new?template=dac-compatibility.yml)
+
+---
+
+#### Currently Exploring
+- Cross-platform Hi-Fi audio architecture for iPadOS / iOS (USB-C DAC & DoP v1.1)
+- Lossless NAS / WebDAV / OpenSubsonic original-stream playback with zero-underrun pre-caching
+
+#### Contact
+- Support & Feedback: [support@hifixplayer.com](mailto:support@hifixplayer.com)
+- Website: [www.hifixplayer.com](https://www.hifixplayer.com/)
