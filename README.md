@@ -2,6 +2,10 @@
 
 Independent macOS audio software developer focused on **verifiable bit-perfect playback**, **Core Audio Exclusive (Hog Mode)**, **USB DACs**, and **lossless/DSD signal integrity**.
 
+#### Open-Source macOS Audio Tools (MIT)
+- **[mac-dac-probe](https://github.com/kewellxing/mac-dac-probe)** — Zero-dependency macOS CLI to inspect USB DAC hardware sample rates, integer PCM streams, DoP v1.1 capability, and Core Audio Hog Mode.
+- **[lossless-fft-check](https://github.com/kewellxing/lossless-fft-check)** — Accelerate `vDSP` 16K Blackman-Harris FFT CLI to audit FLAC/WAV/AIFF/ALAC libraries for lossy transcodes in the terminal.
+
 ---
 
 #### Featured Project
