@@ -27,7 +27,7 @@ brew install kewellxing/tap/lossless-fft-check
 
 - [Try the 60-minute full-feature trial](https://www.hifixplayer.com/)
 - [View the latest GitHub release](https://github.com/kewellxing/hifi-x-player/releases/latest)
-- [Browse verified DAC compatibility](https://www.hifixplayer.com/dac-compatibility.html)
+- [USB DAC compatibility (supports most UAC2 DACs)](https://www.hifixplayer.com/dac-compatibility)
 
 ---
 
